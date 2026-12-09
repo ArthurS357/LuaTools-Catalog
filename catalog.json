@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T03:02:09Z",
+  "generated_at": "2026-12-09T19:40:31Z",
   "tags": [
     {
       "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -2032,9 +2032,15 @@
     {
       "appid": "242550",
       "name": "Rayman® Legends",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242550/header.jpg?t=1782234498",
-      "fixCount": 1,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242550/baa48d04ecc914d5f193550c640c8450ddf67065/header.jpg?t=1792072424",
+      "fixCount": 2,
       "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        },
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
           "name": "Generic",
@@ -25388,6 +25394,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "3259780",
+      "name": "FINAL FANTASY RESONANCE",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/710da43babb2043f9f6ad0e50023e31167d94708/header.jpg?t=1796385715",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "945faae4-7bc3-4d24-8b43-5828985420c6",
+          "name": "voices38 (crack)",
+          "slug": "voices38-crack",
+          "color": "#22c55e"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "3263320",
       "name": "Carry The Glass",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3263320/e73515ea166913132353f23817c9709c24d691f4/header.jpg?t=1784719075",
@@ -28711,6 +28732,21 @@
       "appid": "5378110",
       "name": "One More Lawn",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378110/13e611ebe83aeaf0ebc0a23354e75cd2670c50ac/header.jpg?t=1794839931",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "5472080",
+      "name": "SHRED A BILLION",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1796396945",
       "fixCount": 1,
       "tags": [
         {
