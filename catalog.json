@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T08:44:16Z",
+  "generated_at": "2026-12-12T04:45:52Z",
   "tags": [
     {
       "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -179,6 +179,21 @@
       "appid": "3900",
       "name": "Sid Meier's Civilization® IV",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3900/header.jpg?t=1724341287",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "4000",
+      "name": "Garry's Mod",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1796661749",
       "fixCount": 1,
       "tags": [
         {
@@ -12992,7 +13007,7 @@
       "appid": "1237950",
       "name": "STAR WARS™ Battlefront™ II",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237950/header.jpg?t=1777393714",
-      "fixCount": 1,
+      "fixCount": 2,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -13022,7 +13037,7 @@
       "appid": "1237980",
       "name": "STAR WARS™ Battlefront",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237980/header.jpg?t=1777393769",
-      "fixCount": 1,
+      "fixCount": 2,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -13082,7 +13097,7 @@
       "appid": "1238810",
       "name": "Battlefield™ V",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238810/header.jpg?t=1772707365",
-      "fixCount": 1,
+      "fixCount": 2,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -13112,7 +13127,7 @@
       "appid": "1238840",
       "name": "Battlefield™ 1",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238840/header.jpg?t=1777324289",
-      "fixCount": 1,
+      "fixCount": 2,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -13142,7 +13157,7 @@
       "appid": "1238880",
       "name": "Battlefield™ Hardline",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1238880/header.jpg?t=1777391940",
-      "fixCount": 1,
+      "fixCount": 2,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -18132,6 +18147,21 @@
           "name": "Online Fix",
           "slug": "online-fix",
           "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "1811260",
+      "name": "EA SPORTS™ FIFA 23",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1811260/header.jpg?t=1750187458",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
         }
       ],
       "source": "lua.tools"
@@ -28762,6 +28792,21 @@
       "appid": "5378110",
       "name": "One More Lawn",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378110/13e611ebe83aeaf0ebc0a23354e75cd2670c50ac/header.jpg?t=1794839931",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "5458210",
+      "name": "How They Built the Pyramids",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/599d916ffb86b5b08f77205dff6b762d4a9ed836/header.jpg?t=1796980171",
       "fixCount": 1,
       "tags": [
         {
