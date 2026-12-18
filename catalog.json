@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T21:36:58Z",
+  "generated_at": "2026-12-18T21:25:38Z",
   "tags": [
     {
       "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -20792,6 +20792,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "2288340",
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "945faae4-7bc3-4d24-8b43-5828985420c6",
+          "name": "voices38 (crack)",
+          "slug": "voices38-crack",
+          "color": "#22c55e"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "2290000",
       "name": "TerraScape",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2290000/header.jpg?t=1784657300",
@@ -27026,6 +27041,27 @@
       "source": "lua.tools"
     },
     {
+      "appid": "3768760",
+      "name": "007 First Light",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "3787240",
       "name": "MARVEL Tōkon: Fighting Souls",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/943fda32c11b3e3f451458ffa95a4adca1f316a4/header.jpg?t=1788520309",
@@ -27461,7 +27497,7 @@
       "appid": "4001890",
       "name": "How to Fish",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
-      "fixCount": 2,
+      "fixCount": 1,
       "tags": [
         {
           "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
@@ -28781,6 +28817,21 @@
       "appid": "5228920",
       "name": "Brick by Brick: Tidy Up the Small Town!",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5228920/8c57f18ab6a1940b328584fe5556f4c87839e1a0/header.jpg?t=1795935218",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "5246700",
+      "name": "Defilade",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
       "fixCount": 1,
       "tags": [
         {
