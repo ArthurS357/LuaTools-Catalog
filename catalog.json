@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T12:06:40Z",
+  "generated_at": "2026-12-26T21:12:51Z",
   "tags": [
     {
       "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -765,6 +765,21 @@
           "name": "Online Fix",
           "slug": "online-fix",
           "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "47700",
+      "name": "Command & Conquer™ 4 Tiberian Twilight",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/47700/header.jpg?t=1779987211",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
         }
       ],
       "source": "lua.tools"
@@ -2300,6 +2315,21 @@
       "appid": "250900",
       "name": "The Binding of Isaac: Rebirth",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "251570",
+      "name": "7 Days to Die",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1797530681",
       "fixCount": 1,
       "tags": [
         {
@@ -4964,6 +4994,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "435150",
+      "name": "Divinity: Original Sin 2 - Definitive Edition",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/435150/3f6ee788cb01bd65097c52399d536eb424b4876f/header.jpg?t=1765811123",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "436260",
       "name": "Ultimate Arena FPS",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/436260/header.jpg?t=1653640604",
@@ -6366,6 +6411,21 @@
           "name": "Online Fix",
           "slug": "online-fix",
           "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "562810",
+      "name": "MONOPOLY® PLUS",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/562810/header.jpg?t=1727888602",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
         }
       ],
       "source": "lua.tools"
@@ -9191,6 +9251,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "850190",
+      "name": "Goat Simulator 3",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850190/8d86157e7fb48b963d95879e81b97ff9f7b619d5/header.jpg?t=1796632203",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "850320",
       "name": "PHOGS!",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/850320/header.jpg?t=1741171193",
@@ -11350,7 +11425,7 @@
     {
       "appid": "1091500",
       "name": "Cyberpunk 2077",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "fixCount": 1,
       "tags": [
         {
@@ -12647,6 +12722,21 @@
       "appid": "1211020",
       "name": "Wobbly Life",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211020/86c3e16dfbfec027053c733d929a61ecfd15278a/header.jpg?t=1761037189",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "1211600",
+      "name": "ZED ZONE",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211600/9f1a9bbc7ecdb8e8d1442933aecac950dc4d47a3/header.jpg?t=1797846815",
       "fixCount": 1,
       "tags": [
         {
@@ -16742,6 +16832,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "1623730",
+      "name": "Palworld",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "1624060",
       "name": "Space for Sale",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1624060/header.jpg?t=1744709274",
@@ -16880,6 +16985,21 @@
       "appid": "1641960",
       "name": "Forever Skies",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1641960/5afd7a74cd852f48c07294a9a2a1a2801af87aeb/header.jpg?t=1783631791",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "1643320",
+      "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/9c8da5440ab033af46b9c7fecfd37166479d2ea6/header.jpg?t=1797411860",
       "fixCount": 1,
       "tags": [
         {
@@ -19265,6 +19385,21 @@
       "appid": "1966720",
       "name": "Lethal Company",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg?t=1775380053",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "1969370",
+      "name": "LEGO® Party!",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1969370/bdd135d96ca368b1e1cb4f221052adcd0cfbff61/header.jpg?t=1783611891",
       "fixCount": 1,
       "tags": [
         {
@@ -22301,12 +22436,6 @@
       "fixCount": 1,
       "tags": [
         {
-          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
-          "name": "Generic",
-          "slug": "generic",
-          "color": "#ec4899"
-        },
-        {
           "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
           "name": "Online Fix",
           "slug": "online-fix",
@@ -23560,7 +23689,7 @@
     {
       "appid": "2835570",
       "name": "Buckshot Roulette",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg?t=1783085442",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/header.jpg?t=1797423320",
       "fixCount": 1,
       "tags": [
         {
@@ -28927,6 +29056,21 @@
       "appid": "5458210",
       "name": "How They Built the Pyramids",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/599d916ffb86b5b08f77205dff6b762d4a9ed836/header.jpg?t=1796980171",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "5460910",
+      "name": "Mayday Airways",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460910/4e159bfcfbb59cd9cd86d1d1b7a2ed2a85713e1b/header.jpg?t=1796561085",
       "fixCount": 1,
       "tags": [
         {
