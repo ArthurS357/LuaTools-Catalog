@@ -1,7 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T03:23:50Z",
+  "generated_at": "2026-12-27T21:41:20Z",
   "tags": [
+    {
+      "id": "c7f80969-e438-4405-aeaa-a71186f48161",
+      "name": "Denuvo Crack (not voices38)",
+      "slug": "denuvo-crack-not-voices38",
+      "color": "#a78bfa"
+    },
     {
       "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
       "name": "Generic",
@@ -11705,10 +11711,10 @@
       "fixCount": 1,
       "tags": [
         {
-          "id": "945faae4-7bc3-4d24-8b43-5828985420c6",
-          "name": "voices38 (crack)",
-          "slug": "voices38-crack",
-          "color": "#22c55e"
+          "id": "c7f80969-e438-4405-aeaa-a71186f48161",
+          "name": "Denuvo Crack (not voices38)",
+          "slug": "denuvo-crack-not-voices38",
+          "color": "#a78bfa"
         }
       ],
       "source": "lua.tools"
@@ -17903,6 +17909,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "1761390",
+      "name": "Hatsune Miku: Project DIVA Mega Mix+",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761390/header.jpg?t=1763684613",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "c7f80969-e438-4405-aeaa-a71186f48161",
+          "name": "Denuvo Crack (not voices38)",
+          "slug": "denuvo-crack-not-voices38",
+          "color": "#a78bfa"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "1761620",
       "name": "Headbangers: Rhythm Royale",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1761620/header.jpg?t=1761838683",
@@ -18873,6 +18894,21 @@
           "name": "Online Fix",
           "slug": "online-fix",
           "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "1875830",
+      "name": "Shin Megami Tensei V: Vengeance",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875830/header.jpg?t=1798070886",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "c7f80969-e438-4405-aeaa-a71186f48161",
+          "name": "Denuvo Crack (not voices38)",
+          "slug": "denuvo-crack-not-voices38",
+          "color": "#a78bfa"
         }
       ],
       "source": "lua.tools"
