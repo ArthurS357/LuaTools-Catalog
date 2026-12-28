@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T21:41:20Z",
+  "generated_at": "2026-12-28T15:05:28Z",
   "tags": [
     {
       "id": "c7f80969-e438-4405-aeaa-a71186f48161",
@@ -26473,8 +26473,8 @@
     {
       "appid": "3527290",
       "name": "PEAK",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg?t=1792684718",
-      "fixCount": 2,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3527290/31bac6b2eccf09b368f5e95ce510bae2baf3cfcd/header.jpg?t=1797261619",
+      "fixCount": 1,
       "tags": [
         {
           "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
