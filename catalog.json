@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T14:13:18Z",
+  "generated_at": "2026-12-29T22:56:17Z",
   "tags": [
     {
       "id": "c7f80969-e438-4405-aeaa-a71186f48161",
@@ -6437,6 +6437,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "552620",
+      "name": "ATOM RPG: Post-apocalyptic indie game",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552620/6f888773cf2a3438eba394f466248da94a436591/header.jpg?t=1792762822",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "553310",
       "name": "Lethal League Blaze",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553310/header.jpg?t=1699872274",
@@ -11812,8 +11827,8 @@
     {
       "appid": "1114150",
       "name": "CarX Street",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1114150/3e0e5f9e624ae3da8d842ab74892e8a052546173/header.jpg?t=1784896581",
-      "fixCount": 1,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1114150/0934c303e92228bee29d7b0c58a75cc0f4710b2b/header.jpg?t=1797509763",
+      "fixCount": 2,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -20486,6 +20501,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "2172910",
+      "name": "CAPTAIN TSUBASA 2: WORLD FIGHTERS",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2172910/714df3514b1166414caef8c31b092f5786e8245d/header.jpg?t=1788135682",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "2174420",
       "name": "Lucky Goal",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2174420/header.jpg?t=1735748515",
@@ -22370,6 +22400,21 @@
       "appid": "2518430",
       "name": "The Backrooms : Last Expedition",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2518430/header.jpg?t=1695404425",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "2523740",
+      "name": "DreamWorks Shrek 2 Remastered",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523740/abfa94e9a286146554386662e218aae82716711f/header.jpg?t=1797528038",
       "fixCount": 1,
       "tags": [
         {
