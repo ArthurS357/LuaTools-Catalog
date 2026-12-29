@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T15:05:28Z",
+  "generated_at": "2026-12-29T01:21:51Z",
   "tags": [
     {
       "id": "c7f80969-e438-4405-aeaa-a71186f48161",
@@ -5138,7 +5138,7 @@
       "appid": "447040",
       "name": "Watch_Dogs® 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/447040/header.jpg?t=1751986887",
-      "fixCount": 1,
+      "fixCount": 2,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
