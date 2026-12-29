@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T01:21:51Z",
+  "generated_at": "2026-12-29T14:13:18Z",
   "tags": [
     {
       "id": "c7f80969-e438-4405-aeaa-a71186f48161",
@@ -1250,6 +1250,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "203140",
+      "name": "Hitman: Absolution™",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203140/header.jpg?t=1734461136",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "203250",
       "name": "Star Trek",
       "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/203250/header.jpg",
@@ -2055,6 +2070,21 @@
           "name": "Online Fix",
           "slug": "online-fix",
           "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "241560",
+      "name": "The Crew™",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/241560/header.jpg?t=1702566109",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
         }
       ],
       "source": "lua.tools"
@@ -3006,6 +3036,21 @@
           "name": "Ubisoft",
           "slug": "ubisoft",
           "color": "#ef4444"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "289950",
+      "name": "Construction Simulator 2015",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289950/header.jpg?t=1741870189",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
         }
       ],
       "source": "lua.tools"
@@ -6101,6 +6146,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "532210",
+      "name": "Life is Strange 2",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/532210/header.jpg?t=1771868183",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "c7f80969-e438-4405-aeaa-a71186f48161",
+          "name": "Denuvo Crack (not voices38)",
+          "slug": "denuvo-crack-not-voices38",
+          "color": "#a78bfa"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "533010",
       "name": "Filthy Lucre",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/533010/header.jpg?t=1520852581",
@@ -7290,6 +7350,21 @@
           "name": "Ubisoft",
           "slug": "ubisoft",
           "color": "#ef4444"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "648350",
+      "name": "Jurassic World Evolution",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/header.jpg?t=1750957705",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "c7f80969-e438-4405-aeaa-a71186f48161",
+          "name": "Denuvo Crack (not voices38)",
+          "slug": "denuvo-crack-not-voices38",
+          "color": "#a78bfa"
         }
       ],
       "source": "lua.tools"
@@ -10544,6 +10619,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "996470",
+      "name": "eFootball  PES 2020",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996470/header.jpg?t=1606348937",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "945faae4-7bc3-4d24-8b43-5828985420c6",
+          "name": "voices38 (crack)",
+          "slug": "voices38-crack",
+          "color": "#22c55e"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "996770",
       "name": "Moving Out",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996770/header.jpg?t=1781014487",
@@ -13001,6 +13091,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "1225570",
+      "name": "Unravel Two",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg?t=1777389655",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "1226990",
       "name": "Mechanica",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1226990/header.jpg?t=1738624081",
@@ -14126,6 +14231,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "1313860",
+      "name": "EA SPORTS™ FIFA 21",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1313860/header.jpg?t=1678115726",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "1314000",
       "name": "Achilles: Legends Untold",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1314000/279c286365c731e249ad3699df26ea44fd0aa77e/header.jpg?t=1783674437",
@@ -14771,6 +14891,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "1382330",
+      "name": "Persona® 5 Strikers",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1382330/header.jpg?t=1798073559",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "c7f80969-e438-4405-aeaa-a71186f48161",
+          "name": "Denuvo Crack (not voices38)",
+          "slug": "denuvo-crack-not-voices38",
+          "color": "#a78bfa"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "1383960",
       "name": "Nickelodeon Kart Racers 2: Grand Prix",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1383960/header.jpg?t=1746026506",
@@ -14901,6 +15036,21 @@
           "name": "Online Fix",
           "slug": "online-fix",
           "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "1401590",
+      "name": "Disney Dreamlight Valley",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1401590/75d93354f2e88500f256a1cd75ef8c6d25591d14/header.jpg?t=1796825933",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
         }
       ],
       "source": "lua.tools"
@@ -18077,6 +18227,21 @@
       "appid": "1774770",
       "name": "Phantom Hysteria",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1774770/header.jpg?t=1694647937",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "1778820",
+      "name": "TEKKEN 8",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/bb40124a525d6146a7c1ee4848bf3a14aa716224/header.jpg?t=1794438159",
       "fixCount": 1,
       "tags": [
         {
@@ -21674,6 +21839,21 @@
       "appid": "2427700",
       "name": "Backpack Battles",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427700/75fd59d3c14c32bbba9be83dcae2585b5e17eff5/header.jpg?t=1778121458",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "2430390",
+      "name": "DYSPLACED",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2430390/7339f9a993b9bba2c762e0aab53b0673292e78db/header.jpg?t=1797447120",
       "fixCount": 1,
       "tags": [
         {
@@ -26261,6 +26441,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "3447800",
+      "name": "Recycle Rivals",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3447800/f17227803f57281d2746ec12b5231d2eb74f49b2/header.jpg?t=1797271075",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "3448650",
       "name": "Aliens: Fireteam Elite 2",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3448650/9b3d808b5a39c572dc13ced8024e8085bd306805/header.jpg?t=1787672724",
@@ -28814,6 +29009,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "4929280",
+      "name": "Act Normal",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1797939431",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "4948000",
       "name": "Moo Who?",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4948000/362297ea18447bdf634052b56e7c1bc3d9ed2e72/header.jpg?t=1787331470",
@@ -29173,6 +29383,21 @@
       "appid": "5575420",
       "name": "Put Out The Sun",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/c7fae8e337b94a6baa5660b5c56bcd7fa675ecc6/header.jpg?t=1796506927",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "5644030",
+      "name": "Tontics: Gallery Heist",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644030/e24afdb84bb96632a43a8b1481c4070631459c30/header.jpg?t=1798499568",
       "fixCount": 1,
       "tags": [
         {
