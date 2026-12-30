@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T13:23:48Z",
+  "generated_at": "2026-12-30T23:05:12Z",
   "tags": [
     {
       "id": "c7f80969-e438-4405-aeaa-a71186f48161",
@@ -552,6 +552,21 @@
           "name": "Ubisoft",
           "slug": "ubisoft",
           "color": "#ef4444"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "33420",
+      "name": "Call of Juarez: The Cartel",
+      "header_image": "https://shared.steamstatic.com/store_item_assets/steam/apps/33420/header.jpg",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
         }
       ],
       "source": "lua.tools"
@@ -1407,6 +1422,21 @@
           "name": "Online Fix",
           "slug": "online-fix",
           "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "208650",
+      "name": "Batman™: Arkham Knight",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208650/header.jpg?t=1794605442",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "c7f80969-e438-4405-aeaa-a71186f48161",
+          "name": "Denuvo Crack (not voices38)",
+          "slug": "denuvo-crack-not-voices38",
+          "color": "#a78bfa"
         }
       ],
       "source": "lua.tools"
@@ -5556,6 +5586,21 @@
           "name": "Online Fix",
           "slug": "online-fix",
           "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "476600",
+      "name": "Call of Duty®: WWII",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/476600/header.jpg?t=1780963893",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
         }
       ],
       "source": "lua.tools"
@@ -11534,6 +11579,21 @@
       "appid": "1085510",
       "name": "Garfield Kart - Furious Racing",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085510/b124a0dbf4fdc5b984268f92921f246ecba04c9c/header.jpg?t=1750323385",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "1086940",
+      "name": "Baldur's Gate 3",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
       "fixCount": 1,
       "tags": [
         {
