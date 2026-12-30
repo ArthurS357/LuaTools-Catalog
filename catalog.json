@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T22:56:17Z",
+  "generated_at": "2026-12-30T13:23:48Z",
   "tags": [
     {
       "id": "c7f80969-e438-4405-aeaa-a71186f48161",
@@ -363,6 +363,42 @@
           "name": "Online Fix",
           "slug": "online-fix",
           "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "17300",
+      "name": "Crysis",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17300/header.jpg?t=1777495390",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "17330",
+      "name": "Crysis Warhead®",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17330/header.jpg?t=1734377275",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
         }
       ],
       "source": "lua.tools"
@@ -5456,7 +5492,7 @@
       "appid": "470220",
       "name": "UNO",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/470220/b8741c3f32ce4560f33d6a7af256ec8c9828f285/header.jpg?t=1779899040",
-      "fixCount": 3,
+      "fixCount": 1,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -5633,7 +5669,7 @@
       "appid": "488790",
       "name": "South Park™: The Fractured But Whole™",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/488790/header.jpg?t=1777994114",
-      "fixCount": 1,
+      "fixCount": 2,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -13991,6 +14027,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "1282690",
+      "name": "Crysis® 3",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282690/header.jpg?t=1777495241",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "1282760",
       "name": "Mad Streets",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282760/header.jpg?t=1649103375",
@@ -20150,6 +20201,36 @@
       "source": "lua.tools"
     },
     {
+      "appid": "2096600",
+      "name": "Crysis 2 Remastered",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096600/c31e1907d3e05b05578d1dc928826b70cde66e6f/header.jpg?t=1783414847",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "2096610",
+      "name": "Crysis 3 Remastered",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2096610/ca8cc5ee7d4ce7a8fda5b050a9827aa117768b86/header.jpg?t=1783415156",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "2106670",
       "name": "Gatekeeper",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2106670/97ff42508f66f09a37d7f5108262344659ad6428/header.jpg?t=1777969946",
@@ -20965,8 +21046,8 @@
     {
       "appid": "2239550",
       "name": "Watch Dogs®: Legion",
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239550/header.jpg?t=1747655055",
-      "fixCount": 1,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239550/header.jpg?t=1788548571",
+      "fixCount": 2,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
@@ -21017,6 +21098,21 @@
       "appid": "2254990",
       "name": "Permafrost",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2254990/693eff202c061aaecba330b44d76485a672bea97/header.jpg?t=1791980722",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "2255370",
+      "name": "Directive 8020",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2255370/89582fa63bae22a2577cc5fd4df97badc4da761a/header.jpg?t=1795441730",
       "fixCount": 1,
       "tags": [
         {
@@ -25418,6 +25514,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "3127230",
+      "name": "PBA Pro Bowling 2026",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127230/ac2194d554ea85af2bcdc7d2fc04d75eb81a07b9/header.jpg?t=1785424516",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "3130340",
       "name": "Bean There, Won That",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3130340/header.jpg?t=1741366009",
@@ -29309,6 +29420,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "5313470",
+      "name": "Figure Me Out",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5313470/2501fdac2bb79ccecc260783360aff70ae781e69/header.jpg?t=1793723212",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "5335510",
       "name": "Moon Sweepers",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/41e1e802dfc069cc245b91043e451a2f9ffa80e3/header.jpg?t=1792950881",
@@ -29353,6 +29479,21 @@
       "appid": "5378110",
       "name": "One More Lawn",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378110/13e611ebe83aeaf0ebc0a23354e75cd2670c50ac/header.jpg?t=1794839931",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "5427110",
+      "name": "Lost Bitcoin",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/6ae17d67a62ca84579558904b4feda3d26ae5c49/header.jpg?t=1798298839",
       "fixCount": 1,
       "tags": [
         {
@@ -29413,6 +29554,21 @@
       "appid": "5527800",
       "name": "No Asteroids",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1796064209",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "5551820",
+      "name": "Pave The Universe",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551820/6b77e9e19cb981a87fbaaab5cb8aa6d2bb4bc72e/header_alt_assets_0.jpg?t=1798053658",
       "fixCount": 1,
       "tags": [
         {
