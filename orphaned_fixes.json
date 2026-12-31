@@ -21,6 +21,43 @@
           }
         }
       ]
+    },
+    {
+      "appid": "2406770",
+      "name": "Bodycam",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg",
+      "tags": ["online-fix"],
+      "fixes": [
+        {
+          "id": "orphan-bodycam-fix",
+          "title": "Online Fix (Compatibility + Manifest)",
+          "description": "Compatibility fix and manifest for current Bodycam build. Credits: aarxx.ley",
+          "tags": ["online-fix"],
+          "created_at": "2026-12-30",
+          "manifest": {
+            "url": "https://github.com/ArthurS357/LuaTools-Catalog/releases/download/fixes-v1/2406770-manifest.zip",
+            "sha256": "f7b29f9cce8f6aa56efe63a6745de7e16b179f86e5a917af4c907fcc5cb961c7",
+            "filename": "2406770-manifest.zip"
+          },
+          "fix": {
+            "url": "https://github.com/ArthurS357/LuaTools-Catalog/releases/download/fixes-v1/2406770-fix.zip",
+            "sha256": "fcd93ccf1bcc7d68a20383de668ae83186be06f046ec49e2d128a2e30d6d969e",
+            "filename": "2406770-fix.zip"
+          }
+        },
+        {
+          "id": "orphan-bodycam-content",
+          "title": "Full Unlocked Content",
+          "description": "Additional unlocked content package for current Bodycam build. Credits: aarxx.ley",
+          "tags": ["online-fix"],
+          "created_at": "2026-12-30",
+          "fix": {
+            "url": "https://github.com/ArthurS357/LuaTools-Catalog/releases/download/fixes-v1/2406770-content.zip",
+            "sha256": "0eb555cb74729d36962a153f5bc6322079526e9a0a4b4f8fb6a4c8f4c0b1f3a0",
+            "filename": "2406770-content.zip"
+          }
+        }
+      ]
     }
   ]
 }
