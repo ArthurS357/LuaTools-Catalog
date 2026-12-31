@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T23:05:12Z",
+  "generated_at": "2026-12-31T02:56:53Z",
   "tags": [
     {
       "id": "c7f80969-e438-4405-aeaa-a71186f48161",
@@ -21950,7 +21950,7 @@
       "appid": "2406770",
       "name": "Bodycam",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/b533bca55927692f0cf812ebb91c6e6e8f5cb4a6/header_alt_assets_4.jpg?t=1794683329",
-      "fixCount": 1,
+      "fixCount": 3,
       "tags": [
         {
           "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
@@ -21959,7 +21959,61 @@
           "color": "#3b82f6"
         }
       ],
-      "source": "lua.tools"
+      "source": "merged",
+      "fixes": [
+        {
+          "id": "orphan-bodycam-fix",
+          "title": "Online Fix (Compatibility + Manifest)",
+          "description": "Compatibility fix and manifest for current Bodycam build. Credits: aarxx.ley",
+          "tags": [
+            {
+              "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+              "name": "Online Fix",
+              "slug": "online-fix",
+              "color": "#3b82f6"
+            }
+          ],
+          "hasManifest": true,
+          "hasFix": true,
+          "manifestFilename": "2406770-manifest.zip",
+          "fixFilename": "2406770-fix.zip",
+          "createdAt": "2026-12-30",
+          "downloads": {
+            "manifest": {
+              "url": "https://github.com/ArthurS357/LuaTools-Catalog/releases/download/fixes-v1/2406770-manifest.zip",
+              "sha256": "f7b29f9cce8f6aa56efe63a6745de7e16b179f86e5a917af4c907fcc5cb961c7"
+            },
+            "fix": {
+              "url": "https://github.com/ArthurS357/LuaTools-Catalog/releases/download/fixes-v1/2406770-fix.zip",
+              "sha256": "fcd93ccf1bcc7d68a20383de668ae83186be06f046ec49e2d128a2e30d6d969e"
+            }
+          }
+        },
+        {
+          "id": "orphan-bodycam-content",
+          "title": "Full Unlocked Content",
+          "description": "Additional unlocked content package for current Bodycam build. Credits: aarxx.ley",
+          "tags": [
+            {
+              "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+              "name": "Online Fix",
+              "slug": "online-fix",
+              "color": "#3b82f6"
+            }
+          ],
+          "hasManifest": false,
+          "hasFix": true,
+          "manifestFilename": null,
+          "fixFilename": "2406770-content.zip",
+          "createdAt": "2026-12-30",
+          "downloads": {
+            "fix": {
+              "url": "https://github.com/ArthurS357/LuaTools-Catalog/releases/download/fixes-v1/2406770-content.zip",
+              "sha256": "0eb555cb74729d36962a153f5bc6322079526e9a0a4b4f8fb6a4c8f4c0b1f3a0"
+            }
+          }
+        }
+      ]
     },
     {
       "appid": "2408820",
