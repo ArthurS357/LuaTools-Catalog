@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T14:10:15Z",
+  "generated_at": "2027-01-01T22:59:40Z",
   "tags": [
     {
       "id": "c7f80969-e438-4405-aeaa-a71186f48161",
@@ -494,6 +494,21 @@
       "appid": "28000",
       "name": "Kane & Lynch 2: Dog Days",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/28000/header.jpg?t=1779983015",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "32330",
+      "name": "LEGO® Indiana Jones™: The Original Adventures",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/32330/header.jpg?t=1699055876",
       "fixCount": 1,
       "tags": [
         {
@@ -1383,6 +1398,21 @@
           "name": "Rockstar Games",
           "slug": "rockstar-games",
           "color": "#f97316"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "204120",
+      "name": "LEGO® Harry Potter: Years 5-7",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204120/header.jpg?t=1780599993",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
         }
       ],
       "source": "lua.tools"
@@ -2438,6 +2468,21 @@
       "appid": "249050",
       "name": "Dungeon of the ENDLESS™",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249050/header.jpg?t=1762448284",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "249130",
+      "name": "LEGO® Marvel™ Super Heroes",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/249130/header.jpg?t=1794607445",
       "fixCount": 1,
       "tags": [
         {
@@ -4025,6 +4070,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "352400",
+      "name": "LEGO® Jurassic World",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/352400/header.jpg?t=1780600160",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "355790",
       "name": "Styx: Shards of Darkness",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/355790/header.jpg?t=1778174587",
@@ -4760,6 +4820,21 @@
       "appid": "405290",
       "name": "Charlie Murder",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405290/header.jpg?t=1666985760",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "405310",
+      "name": "LEGO® MARVEL's Avengers",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/405310/header.jpg?t=1780599434",
       "fixCount": 1,
       "tags": [
         {
@@ -9320,6 +9395,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "818320",
+      "name": "LEGO® The Incredibles",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/818320/header.jpg?t=1798058273",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "823950",
       "name": "Re:Legend",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/823950/header.jpg?t=1728552012",
@@ -9383,6 +9473,21 @@
       "appid": "826600",
       "name": "I am not a Monster: First Contact",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/826600/header.jpg?t=1748579222",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "829110",
+      "name": "LEGO® DC Super-Villains",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/829110/header.jpg?t=1793897679",
       "fixCount": 1,
       "tags": [
         {
@@ -10091,6 +10196,21 @@
       "appid": "917950",
       "name": "Vellum",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/917950/09e12018fa1e6883cff59aab4aa40e43bfcc2178/header.jpg?t=1780616152",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "920210",
+      "name": "LEGO® Star Wars™: The Skywalker Saga",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1793839537",
       "fixCount": 1,
       "tags": [
         {
@@ -24860,6 +24980,21 @@
       "appid": "2949320",
       "name": "Ratatan",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2949320/c9c9c3ca114d41226c6007e4ebf9c1f3256b4d78/header.jpg?t=1776161323",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "2950340",
+      "name": "LEGO® Harry Potter™ Collection",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950340/header.jpg?t=1781547985",
       "fixCount": 1,
       "tags": [
         {
