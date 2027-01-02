@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T22:59:40Z",
+  "generated_at": "2027-01-02T12:47:24Z",
   "tags": [
     {
       "id": "c7f80969-e438-4405-aeaa-a71186f48161",
@@ -394,6 +394,21 @@
           "slug": "online-fix",
           "color": "#3b82f6"
         },
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "17410",
+      "name": "Mirror's Edge™",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17410/header.jpg?t=1777394972",
+      "fixCount": 1,
+      "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
           "name": "Generic",
@@ -5252,6 +5267,27 @@
       "source": "lua.tools"
     },
     {
+      "appid": "435480",
+      "name": "Trials of the Blood Dragon",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/435480/header.jpg?t=1680017366",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
+          "name": "Generic",
+          "slug": "generic",
+          "color": "#ec4899"
+        },
+        {
+          "id": "826b2f0a-01c7-4e2b-b90c-caee533903dc",
+          "name": "Ubisoft",
+          "slug": "ubisoft",
+          "color": "#ef4444"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "436260",
       "name": "Ultimate Arena FPS",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/436260/header.jpg?t=1653640604",
@@ -5855,13 +5891,19 @@
       "appid": "488790",
       "name": "South Park™: The Fractured But Whole™",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/488790/header.jpg?t=1777994114",
-      "fixCount": 2,
+      "fixCount": 1,
       "tags": [
         {
           "id": "fe3f2ad5-a66d-4fa1-8d08-c01dfc39e303",
           "name": "Generic",
           "slug": "generic",
           "color": "#ec4899"
+        },
+        {
+          "id": "826b2f0a-01c7-4e2b-b90c-caee533903dc",
+          "name": "Ubisoft",
+          "slug": "ubisoft",
+          "color": "#ef4444"
         }
       ],
       "source": "lua.tools"
@@ -19526,6 +19568,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "1898300",
+      "name": "ASKA",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1898300/23528b2b61353979035f8efceef82ce3aa6bb311/header.jpg?t=1793112853",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "1903340",
       "name": "Clair Obscur: Expedition 33",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1782830877",
@@ -20402,6 +20459,21 @@
       "source": "lua.tools"
     },
     {
+      "appid": "2087540",
+      "name": "Escape from Playtime",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2087540/ae8bd1812254242c63c873d45f134d4056535439/header.jpg?t=1797534738",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
       "appid": "2088650",
       "name": "Mist Slayer",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2088650/header.jpg?t=1729238511",
@@ -20876,6 +20948,21 @@
       "appid": "2174420",
       "name": "Lucky Goal",
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2174420/header.jpg?t=1735748515",
+      "fixCount": 1,
+      "tags": [
+        {
+          "id": "afae0064-4bb0-4735-93f2-8c5c4e7e3287",
+          "name": "Online Fix",
+          "slug": "online-fix",
+          "color": "#3b82f6"
+        }
+      ],
+      "source": "lua.tools"
+    },
+    {
+      "appid": "2174510",
+      "name": "Backseat Champions",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2174510/15ffd721cb029c415bcc4ee2702713c9d52df6a4/header.jpg?t=1794856902",
       "fixCount": 1,
       "tags": [
         {
